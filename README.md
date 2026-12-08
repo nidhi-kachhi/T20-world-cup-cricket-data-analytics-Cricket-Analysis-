@@ -105,7 +105,7 @@ That's all about This Project
 **Nidhi Kachhi**  
 📧 Email:[haldkarnidhi@gmail.com](mailto:haldkarnidhi@gmail.com)   
 
-🌐 GitHub: [github.com/Np2002](https://github.com/Np2002)
+🌐 GitHub: [github.com/nidhi-kachhi](https://github.com/nidhi-kachhi)
 
 
 📎 LinkedIn: [linkedin.com/in/nidhi-kachhi](https://www.linkedin.com/in/nidhi-kachhi/)
